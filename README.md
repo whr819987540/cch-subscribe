@@ -65,5 +65,9 @@ supports_websockets = false
 
 [Releases · openai/codex](https://github.com/openai/codex/releases)
 
+# 最终效果
+
+![image-20260601193611654](https://raw.githubusercontent.com/whr819987540/pic/main/image-20260601193611654.png)
+
 # 常见问题
 
