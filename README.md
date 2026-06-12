@@ -1,10 +1,18 @@
-# 下载tailscale并访问某台机器
+# 网络连接
+
+## 方案1：校园网内直连
+
+将后面的`base_url`直接替换为`base_url = "http://172.28.7.174:35666/v1/responses"`
+
+
+
+## 方案2：tailscale穿透
+
+下载tailscale并访问某台机器
 
 [Download | Tailscale](https://tailscale.com/download)
 
 **访问权限需要我手动添加邮箱**
-
-
 
 # cc-switch
 
