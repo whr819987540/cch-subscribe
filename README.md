@@ -79,4 +79,24 @@ supports_websockets = false
 
 # 常见问题
 
-见群聊的录屏与聊天记录
+## tailscale新用户
+
+tailscale注册后，新用户默认需要添加第二个设备
+
+![image-20260620001058465](https://raw.githubusercontent.com/whr819987540/pic/main/image-20260620001058465.png)
+
+滑到页面最下绕过（[Tailscale是否需要至少2个设备？ : r/Tailscale](https://www.reddit.com/r/Tailscale/comments/1qls4ky/does_tailscale_require_a_minimum_of_2_devices/?tl=zh-hans)、[Sharing with friend "Waiting for your second device" : r/Tailscale](https://www.reddit.com/r/Tailscale/comments/1qie9af/sharing_with_friend_waiting_for_your_second_device/)）：
+
+![image-20260620001127733](https://raw.githubusercontent.com/whr819987540/pic/main/image-20260620001127733.png)
+
+然后进入：
+
+![image-20260620001149187](https://raw.githubusercontent.com/whr819987540/pic/main/image-20260620001149187.png)
+
+接受通过邮件发送的tailscale邀请，出现`40902`这个machine即可。
+
+DNS解析验证：`tailscale ping 40902`应该通过。
+
+---
+
+其它: 见群聊的录屏与聊天记录
